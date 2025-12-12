@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tailwind flash toaster</title>
+  <%= csrf_meta_tags %>
+  <%= csp_meta_tag %>
+
+  <%= yield :head %>
+
+  <%= stylesheet_link_tag    "tailwind_flash_toaster/application", media: "all" %>
+</head>
+<body>
+
+<%= yield %>
+
+</body>
+</html>
